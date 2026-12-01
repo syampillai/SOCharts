@@ -56,7 +56,7 @@ import java.util.stream.Collectors;
  *
  * @author Syam
  */
-@NpmPackage(value = "echarts", version = "6.0.0")
+@NpmPackage(value = "echarts", version = "6.1.0")
 @Tag("so-chart")
 @JsModule("./chart.js")
 public class SOChart extends LitComponentWithSize {
